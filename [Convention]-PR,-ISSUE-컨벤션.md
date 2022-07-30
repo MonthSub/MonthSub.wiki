@@ -22,5 +22,5 @@ close:
 
 # ISSUE 컨벤션
 - 브랜치 단위로 ISSUE를 생성합니다.
-- project탭의 board에서 작업 단계에 맞게 이슈를 이동시켜줍니다.
+- project탭의 board에서 작업 단계에 맞게 이슈를 이동시켜줍니다. (organization이 아닌 repository에 속한 것으로!)
 - ISSUE 이름은 '[작업 종류] 이슈 이름'으로 합니다 (ex- `[Feat] Button컴포넌트 구현`)
